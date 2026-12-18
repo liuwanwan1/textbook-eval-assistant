@@ -1,0 +1,27 @@
+# Run artifacts (local, may contain personal or evaluation data)
+logs/
+*.log
+StartupProfileData-NonInteractive
+
+# Real scoring data
+teacher_scores.csv
+teacher_scores.local.csv
+*.scores.local.csv
+
+# Local diagnostics / temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Build outputs
+dist/
+*.zip
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+.vs/
